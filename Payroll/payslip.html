@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payslip - Payslip System</title>
+    <link rel="stylesheet" href="/css/payslip.css">
+</head>
+<body>
+<div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Menu</h2>
+        <ul>
+            <li><a href="overview.html">Overview</a></li>
+            <li><a href="payroll.html">Payroll</a></li>
+            <li class="active"><a href="payslip.html">Payslip</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+        <header class="header">
+            <h1>Employee Payslip</h1>
+        </header>
+
+        <div id="payslipContent" class="payslip-box">
+            <h2>Payslip</h2>
+            <p><strong>Employee Name:</strong> <span id="empName"></span></p>
+            <p><strong>Role:</strong> <span id="empRole"></span></p>
+            <p><strong>Employee ID:</strong> <span id="empId"></span></p>
+            <p><strong>Date:</strong> <span id="empDate"></span></p>
+
+            <table>
+                <tr>
+                    <th>Working Days</th>
+                    <th>Present Days</th>
+                    <th>Leave Days</th>
+                    <th>Basic Salary</th>
+                    <th>Additions</th>
+                    <th>Deductions</th>
+                    <th>Total Salary</th>
+                </tr>
+                <tr>
+                    <td id="workingDays"></td>
+                    <td id="presentDays"></td>
+                    <td id="leaveDays"></td>
+                    <td id="basicSalary"></td>
+                    <td id="additions"></td>
+                    <td id="deductions"></td>
+                    <td id="totalSalary"></td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="form-actions">
+            <button onclick="savePayslip()" class="btn save">Save</button>
+            <button onclick="downloadPDF()" class="btn download">Download PDF</button>
+            <button onclick="printPayslip()" class="btn print">Print</button>
+        </div>
+    </main>
+</div>
+<script src="/libs/jspdf.umd.min.js"></script>
+<script src="/js/payslip.js"></script>
+</body>
+</html>

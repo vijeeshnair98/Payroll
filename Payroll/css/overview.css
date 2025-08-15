@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f9f9f9;
+}
+
+.container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    background: #37474F;
+    color: white;
+    width: 200px;
+    height: 100vh;
+    padding: 20px;
+}
+.sidebar h2 {
+    font-size: 18px;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+.sidebar ul li {
+    margin: 15px 0;
+}
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+}
+.sidebar ul li.active a {
+    font-weight: bold;
+}
+
+/* Main content */
+.main-content {
+    flex: 1;
+    padding: 20px;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.search-box input {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+.card {
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+.card.yellow {
+    background: #FFD740;
+}
+.card.dark {
+    background: #263238;
+    color: white;
+}
+
+/* Calendar & Meetings */
+.calendar-section {
+    display: flex;
+    gap: 20px;
+}
+.calendar table {
+    border-collapse: collapse;
+    width: 100%;
+}
+.calendar th, .calendar td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+.calendar .highlight {
+    background: #FFD740;
+    font-weight: bold;
+}
+.meetings ul {
+    list-style: none;
+    padding: 0;
+}
+.meetings li {
+    background: #FFD740;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 4px;
+}
